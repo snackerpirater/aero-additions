@@ -114,6 +114,12 @@ public class AirblastSpell extends AbstractSpell {
 	public Optional<SoundEvent> getCastStartSound() {
 		return AASounds.AIRBLAST_CAST.asOptional();
 	}
+
+	@Override
+	public void playSound(Optional<SoundEvent> sound, Entity entity) {
+		sound.ifPresent((soundEvent -> entity.playSound(soundEvent, 0.13f, .9f + Utils.random.nextFloat() * .2f)));
+	}
+
 	public static boolean canBeAirblasted(Projectile p) {
 		return !p.getType().is(AAEntityTypeTags.REFLECTION_IMMUNE);
 	}
