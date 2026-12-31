@@ -33,7 +33,7 @@ public class DashSpell extends AbstractSpell {
 			.setMinRarity(SpellRarity.UNCOMMON)
 			.setSchoolResource(AASpells.Schools.WIND_RESOURCE)
 			.setMaxLevel(5)
-			.setCooldownSeconds(2)
+			.setCooldownSeconds(4)
 			.build();
 	@Override
 	public ResourceLocation getSpellResource() {
@@ -41,9 +41,9 @@ public class DashSpell extends AbstractSpell {
 	}
 
 	public DashSpell() {
-		this.baseSpellPower = 10;
-		this.spellPowerPerLevel = 5;
-		this.baseManaCost = 20;
+		this.baseSpellPower = 5;
+		this.spellPowerPerLevel = 1;
+		this.baseManaCost = 40;
 		this.manaCostPerLevel = 2;
 		this.castTime = 0;
 	}
