@@ -1,0 +1,21 @@
+// 1.21.1	2026-04-23T18:11:52.1055579	Tags for minecraft:item mod id vanilla
+af7be9a9298915ff0f6a2b27d29f6d323af3ddd2 data/aero_additions/tags/item/flight_heavy.json
+fd4c4c888d399ae133661daf0bb8bec4fb65fc58 data/aero_additions/tags/item/flight_light.json
+f7dee01ea38b92dd2de916abf9d9a16d09063efb data/aero_additions/tags/item/wind_focus.json
+1949ced4110b1f5e23ed918d78c1666494595344 data/curios/tags/item/spellbook.json
+ab8e92657b2ac31cd340be488260c03c9bc9d24d data/c/tags/item/enchantables.json
+6ba8e4d4413dc745a6df9180658351600d7adb8b data/c/tags/item/tools/melee_weapon.json
+fbc73e53c6897302d2f8975a7591fc594acd2add data/irons_spellbooks/tags/item/inscribed_rune.json
+f7dee01ea38b92dd2de916abf9d9a16d09063efb data/irons_spellbooks/tags/item/school_focus.json
+ab8e92657b2ac31cd340be488260c03c9bc9d24d data/irons_spellbooks/tags/item/staff.json
+67bf3e513547746261ebc3f35cfac604f8d53df6 data/minecraft/tags/item/chest_armor.json
+67bf3e513547746261ebc3f35cfac604f8d53df6 data/minecraft/tags/item/enchantable/chest_armor.json
+2c8d924efe80ef9545fef949973cbe84c84f23da data/minecraft/tags/item/enchantable/foot_armor.json
+5c8616c8a55f3d51c02e56b894c433305acca35d data/minecraft/tags/item/enchantable/head_armor.json
+e8f3da6656481eba72b6ee910532fa55d87cbc4d data/minecraft/tags/item/enchantable/leg_armor.json
+ab8e92657b2ac31cd340be488260c03c9bc9d24d data/minecraft/tags/item/enchantable/sharp_weapon.json
+ab8e92657b2ac31cd340be488260c03c9bc9d24d data/minecraft/tags/item/enchantable/sword.json
+2c8d924efe80ef9545fef949973cbe84c84f23da data/minecraft/tags/item/foot_armor.json
+5c8616c8a55f3d51c02e56b894c433305acca35d data/minecraft/tags/item/head_armor.json
+e8f3da6656481eba72b6ee910532fa55d87cbc4d data/minecraft/tags/item/leg_armor.json
+6ba8e4d4413dc745a6df9180658351600d7adb8b data/minecraft/tags/item/swords.json

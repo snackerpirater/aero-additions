@@ -169,7 +169,7 @@ public class AASpells {
 		//marker signifying when to double jump
 		public static final DeferredHolder<MobEffect, MobEffect> AIRSTEPPING = MOB_EFFECTS.register("airstepping", () -> new MagicMobEffect(MobEffectCategory.BENEFICIAL, 0xd3ebea));
 
-        public static final DeferredHolder<MobEffect, StunEffect> STUNNED = MOB_EFFECTS.register("stunned", () -> new StunEffect(MobEffectCategory.HARMFUL, 0xFFFF00, ParticleTypes.ANGRY_VILLAGER));
+//        public static final DeferredHolder<MobEffect, StunEffect> STUNNED = MOB_EFFECTS.register("stunned", () -> new StunEffect(MobEffectCategory.HARMFUL, 0xFFFF00, ParticleTypes.ANGRY_VILLAGER));
     }
 
 }

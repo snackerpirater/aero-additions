@@ -177,7 +177,7 @@ dependencies {
     implementation "io.redspace:irons_spellbooks:${irons_spells_version}"
     implementation "io.redspace:irons_lib:${irons_lib_version}"
 
-    runtimeOnly "io.redspace:irons_jewelry:1.21.1-2.0.0"
+    runtimeOnly "io.redspace:irons_jewelry:1.21.1-2.0.3"
     localRuntime "io.redspace:atlas_api:1.21.1-1.2.0"
     localRuntime "dev.shadowsoffire:ApothicAttributes:${minecraft_version}-2.5.0"
     localRuntime "dev.shadowsoffire:Placebo:${minecraft_version}-${placebo_version}"

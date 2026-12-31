@@ -1,0 +1,3 @@
+// 1.21.1	2026-04-23T18:11:52.1105574	Tags for minecraft:entity_type mod id aero_additions
+a15d44b6e4cb2744c21fd173d65bb9858de283b1 data/aero_additions/tags/entity_type/asphyxiation_immune.json
+cfa167a2fa47d20d81d4f21b926b778fad796d35 data/aero_additions/tags/entity_type/reflection_immune.json
