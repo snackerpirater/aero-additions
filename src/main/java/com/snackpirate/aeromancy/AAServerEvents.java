@@ -8,8 +8,11 @@ import com.snackpirate.aeromancy.network.AeromancySpellData;
 import com.snackpirate.aeromancy.spells.AASpells;
 import com.snackpirate.aeromancy.spells.summon_breeze.SummonedBreeze;
 import com.snackpirate.aeromancy.spells.wind_blade.WindBladeProjectile;
+import io.redspace.ironsspellbooks.api.config.ModifyDefaultConfigValuesEvent;
+import io.redspace.ironsspellbooks.api.config.SpellConfigParameter;
 import io.redspace.ironsspellbooks.api.events.SpellOnCastEvent;
 import io.redspace.ironsspellbooks.api.events.SpellTeleportEvent;
+import io.redspace.ironsspellbooks.api.registry.SpellRegistry;
 import io.redspace.ironsspellbooks.capabilities.magic.PocketDimensionManager;
 import io.redspace.ironsspellbooks.capabilities.magic.PortalManager;
 import io.redspace.ironsspellbooks.capabilities.magic.SummonManager;
@@ -121,6 +124,12 @@ public class AAServerEvents {
 		@SubscribeEvent
 		public static void activateFlight(PlayerSwimEvent event) {
 			if (event.getEntity().hasEffect(AASpells.MobEffects.FLIGHT)) event.setResult(EventResult.SUCCESS);
+		}
+		@SubscribeEvent
+		public static void gustSchool(ModifyDefaultConfigValuesEvent event) {
+			if (event.getSpell().equals(SpellRegistry.GUST_SPELL.get())) {
+				event.setDefaultValue(SpellConfigParameter.SCHOOL, AASpells.Schools.WIND.get());
+			}
 		}
 //		@SubscribeEvent
 //		public static void airstepWaterWalk(LivingFluidCollisionEvent event) {
